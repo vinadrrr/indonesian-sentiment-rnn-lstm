@@ -297,9 +297,3 @@ predict_sentiment(["makanannya enak dan pelayanannya ramah sekali"], lstm_model)
 ```
 
 The full code, including the data exploration and evaluation, is in [`notebook/sentiment_rnn_lstm.ipynb`](notebook/sentiment_rnn_lstm.ipynb).
-
-## References
-
-- Wilie, B., Vincentio, K., Winata, G. I., Cahyawijaya, S., Li, X., Lim, Z. Y., Soleman, S., Mahendra, R., Fung, P., Bahar, S., & Purwarianti, A. (2020). *IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding*. Proceedings of AACL-IJCNLP 2020. https://github.com/IndoNLP/indonlu
-- Hochreiter, S., & Schmidhuber, J. (1997). Long Short-Term Memory. *Neural Computation, 9*(8), 1735–1780.
-- TensorFlow Keras documentation: https://www.tensorflow.org/api_docs/python/tf/keras
